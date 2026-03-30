@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sherlin Nisha - Resume</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Times+New+Roman&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --text-color: #333;
+            --light-text: #666;
+            --border-color: #000;
+        }
+
+        body {
+            font-family: 'Times New Roman', Times, serif; /* Using a classic resume font like in the image */
+            color: var(--text-color);
+            background-color: #f0f2f5;
+            margin: 0;
+            padding: 20px;
+            display: flex;
+            justify-content: center;
+        }
+
+        .resume-page {
+            width: 210mm; /* A4 width */
+            min-height: 297mm; /* A4 height */
+            background: white;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+            padding: 40px 50px;
+            box-sizing: border-box;
+            line-height: 1.5;
+            position: relative;
+        }
+
+        /* Print styling */
+        @media print {
+            body { background: white; padding: 0; display: block; }
+            .resume-page { box-shadow: none; width: auto; min-height: auto; padding: 20px 40px; margin: 0; border: none; }
+            .print-btn { display: none; }
+        }
+
+        .print-btn {
+            position: fixed;
+            top: 20px;
+            right: 20px;
+            background: #2563eb;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
+            font-family: 'Inter', sans-serif;
+            font-weight: 600;
+            cursor: pointer;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+            transition: background 0.3s;
+        }
+        .print-btn:hover { background: #1d4ed8; }
+
+        .header {
+            text-align: center;
+            border-bottom: 2px solid var(--border-color);
+            padding-bottom: 10px;
+            margin-bottom: 20px;
+        }
+
+        .header h1 {
+            font-size: 28px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin: 0 0 5px 0;
+        }
+
+        .header p {
+            margin: 3px 0;
+            font-size: 14px;
+        }
+
+        .header a {
+            color: var(--text-color);
+            text-decoration: none;
+        }
+
+        .section {
+            margin-bottom: 20px;
+        }
+
+        .section-title {
+            text-transform: uppercase;
+            font-weight: bold;
+            font-size: 14px;
+            margin-bottom: 10px;
+            border-bottom: 1px solid transparent; /* Keeps spacing aligned */
+        }
+
+        .summary p {
+            font-size: 13px;
+            margin: 0;
+            text-align: justify;
+        }
+
+        .entry-group {
+            display: flex;
+            justify-content: space-between;
+            align-items:baseline;
+            margin-bottom: 5px;
+        }
+        
+        .entry-title {
+            font-weight: bold;
+            font-size: 14px;
+        }
+
+        .entry-date {
+            font-size: 13px;
+            font-weight: bold;
+        }
+
+        .sub-entry-title {
+            font-weight: bold;
+            font-size: 13px;
+            margin: 5px 0 2px 0;
+        }
+
+        ul {
+            margin: 0 0 10px 0;
+            padding-left: 20px;
+        }
+
+        li {
+            font-size: 13px;
+            margin-bottom: 4px;
+        }
+
+        .skills-list li {
+            margin-bottom: 6px;
+        }
+        
+        .skills-list strong {
+            display: inline-block;
+            width: 200px; /* Aligns colons slightly */
+        }
+
+        .lang-list {
+            list-style: none;
+            padding: 0; margin: 0 0 10px 0;
+        }
+        
+        .lang-list li {
+            font-size: 14px;
+            margin-bottom: 2px;
+            font-weight: bold;
+        }
+        
+        .links-list {
+            list-style: none;
+            padding-left: 20px;
+            margin:0;
+        }
+        .links-list li {
+            margin-bottom:3px;
+            font-size:13px;
+            font-weight:bold;
+        }
+        .links-list a {
+            color: var(--text-color);
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+    <button class="print-btn" onclick="window.print()">Print to PDF</button>
+
+    <div class="resume-page">
+        <!-- Header -->
+        <div class="header">
+            <h1>SHERLIN NISHA</h1>
+            <p>Dharmapuri - Tamil Nadu • 8778990579 • <a href="mailto:sherlinnisha13@gmail.com">sherlinnisha13@gmail.com</a></p>
+            <p><a href="https://www.linkedin.com/in/sherlin-nisha-amirtharaj" target="_blank">https://www.linkedin.com/in/sherlin-nisha-amirtharaj</a></p>
+        </div>
+
+        <!-- Executive Summary -->
+        <div class="section summary">
+            <h2 class="section-title">EXECUTIVE SUMMARY</h2>
+            <p>A versatile engineering professional with a dual focus in Data Science and UI/UX Design. Adept in data analysis, visualization, and user-centered design. Proven ability to translate data insights into impactful product experiences using tools like Python, SQL, Tableau, Figma, and Adobe XD. Committed to solving real-world problems with a balance of design aesthetics and analytical rigor.</p>
+        </div>
+
+        <!-- Internship Experience -->
+        <div class="section">
+            <div class="entry-group">
+                <h2 class="section-title">INTERNSHIP EXPERIENCE</h2>
+                <span class="entry-date">Aug 2024 - Aug 2025</span>
+            </div>
+            <div class="entry-title">Engineering Executive</div>
+            <div class="sub-entry-title">Internships & Training (2024)</div>
+            <ul>
+                <li>Corizo (Wipro), Cognifyz: Data Science & Visualization</li>
+                <li>Novitech: Machine Learning & Deep Learning</li>
+                <li>Accent Technosoft: Python with AI</li>
+                <li>Infosys Springboard: Certified Data Science Program</li>
+            </ul>
+        </div>
+
+        <!-- Projects & Contributions -->
+        <div class="section">
+            <div class="entry-group">
+                <h2 class="section-title" style="margin: 0; font-size: 14px;">Projects & Contributions</h2>
+                <span class="entry-date">Mar 2024 - Aug 2025</span>
+            </div>
+            <ul>
+                <li><strong>Leave Ease</strong> – AI-based HR automation tool with intuitive UI/UX</li>
+                <li><strong>Generative AI</strong> – Automated music/video content creation</li>
+                <li><strong>Keystroke Logger Detector</strong> – Hardware-based cybersecurity device</li>
+                <li><strong>Website Traffic Analysis</strong> – Data-driven insights using Python & dashboards</li>
+                <li><strong>CNN-Based Image Quality Enhancement</strong> – Built a CNN model to improve image clarity and significantly reduce noise</li>
+                <li><strong>AI Smart Traffic Signal System</strong> – Developed an AI-driven system to adaptively control traffic signals</li>
+                <li><strong>Hostel Leave & Attendance System</strong> – Full-stack web application to manage hostel leave requests and student attendance</li>
+                <li><strong>IV Bottle Monitoring System</strong> – Smart IoT automated system to continuously monitor IV fluid levels and alert medical staff</li>
+            </ul>
+        </div>
+
+        <!-- Technical Skills -->
+        <div class="section">
+            <h2 class="section-title">TECHNICAL SKILLS</h2>
+            <ul class="skills-list">
+                <li><strong>Programming Languages:</strong> Python (Intermediate), C/C++ (Intermediate), SQL (Beginner)</li>
+                <li><strong>Data Science & Tools:</strong> Data Visualization, Machine Learning, Statistical Analysis, Tableau, MS Excel</li>
+                <li><strong>Design & Development:</strong> Figma, Adobe XD, Sketch, UI/UX Prototyping, Front-end Concepts</li>
+                <li><strong>Soft Skills:</strong> Team Collaboration, Problem Solving, Project Management, Agile Workflow</li>
+            </ul>
+        </div>
+
+        <!-- Education -->
+        <div class="section">
+            <h2 class="section-title">EDUCATION</h2>
+            <div class="entry-group">
+                <div class="entry-title">Bachelor of Engineering in CSE(IOT)</div>
+                <span class="entry-date">Sep 2023 - Jun 2027</span>
+            </div>
+            <div style="font-size: 13px;">SNS College of Engineering</div>
+            <div style="font-size: 13px; margin-top: 4px;">Specialization in Internet of things, cyber security and includes Block Technology.</div>
+        </div>
+
+        <!-- Languages -->
+        <div class="section">
+            <h2 class="section-title">LANGUAGES</h2>
+            <ul class="lang-list">
+                <li>#English (Fluent)</li>
+                <li>#German (Basic)</li>
+            </ul>
+        </div>
+        
+        <!-- Online Profiles -->
+        <div class="section">
+            <h2 class="section-title" style="text-transform: none; margin-bottom: 5px;">Online Profiles</h2>
+            <ul class="links-list">
+                <li>LinkedIn: <a href="https://linkedin.com/in/sherlin-nisha-amirtharaj" target="_blank">linkedin.com/in/sherlin-nisha-amirtharaj</a></li>
+                <li>GitHub: <a href="https://github.com/sherlinnishamary" target="_blank">github.com/sherlinnishamary</a></li>
+                <li>LeetCode: <a href="https://leetcode.com/u/Sherlin_Nisha" target="_blank">leetcode.com/u/Sherlin_Nisha</a></li>
+            </ul>
+        </div>
+
+    </div>
+</body>
+</html>
